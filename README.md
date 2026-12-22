@@ -1,123 +1,139 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3500&pause=500&color=4FC3F7&center=true&vCenter=true&width=800&lines=Hi%2C+ich+bin+Mohamad!;Willkommen+auf+meinem+GitHub;Code.+Create.+Innovate." alt="Typing SVG">
-</h1>
+<div align="center">
 
-<h3 align="center">
-  ⚡ Fachinformatiker Anwendungsentwicklung i. A. | Frontend & Backend | Datenbanken ⚡
-</h3>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&duration=3500&pause=800&color=0A84FF&center=true&vCenter=true&width=700&lines=Hi%2C+ich+bin+Mohamad+%F0%9F%91%8B;Ich+entwickle+Web-%2C+Mobile-+und+Desktop-Apps" alt="Hi, ich bin Mohamad. Ich entwickle Web-, Mobile- und Desktop-Apps." />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MoHadi101&label=Profile%20Views&color=0078D4&style=flat-square" alt="Profile views" />
-</p>
+**Angehender Fachinformatiker für Anwendungsentwicklung aus Hamburg**
 
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-0A84FF?style=for-the-badge&logo=netlify&logoColor=white)](https://mohamadalhadeportfolio.netlify.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/mohamad-al-hade-9b3790292/) [![Xing](https://img.shields.io/badge/Xing-006567?style=for-the-badge&logo=xing&logoColor=white)](https://www.xing.com/profile/Mohamad_AlHade035323)
 
-## 🔥 Das bin ich
+</div>
 
-Ich bin **Mohamad Al Hade**, angehender Fachinformatiker für Anwendungsentwicklung aus Hamburg.  
-Ich liebe es, moderne Web-Apps zu bauen, mit neuen Technologien zu experimentieren und sauberen Code zu schreiben.
+## 👨‍💻 Über mich
 
- =>**Aktuell:** Umschulung bei der CBW Hamburg (seit 07/2025)  
- =>**Lerne gerade:** Vertiefung React & Cloud (AWS) & PHP      
- =>**Suche:** Open-Source-Projekte, bei denen ich mitwirken kann  
- =>**Fun-Fakt:** Ich kann Kaffee trinken und gleichzeitig debuggen 
+Ich bin **Mohamad Al Hade** und baue gern moderne Anwendungen, vom Browser-Spiel bis zur Android-App. Dabei probiere ich neue Technologien aus und lege Wert auf sauberen Code.
 
----
+- 🎓 **Aktuell:** Umschulung bei der CBW Hamburg (seit 07/2025)
+- 🌱 **Ich vertiefe gerade:** React, PHP und Cloud (AWS)
+- 🤝 **Ich suche:** Open-Source-Projekte, bei denen ich mitwirken kann
+- ☕ **Fun Fact:** Ich kann gleichzeitig Kaffee trinken und debuggen
 
-## 🛠️ Mein Tech-Stack
+## 🚀 Ausgewählte Projekte
 
-<p align="center">
-  <a href="https://github.com/MoHadi101" target="_blank">
-    <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-    <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-    <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-    <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-    <br/>
-    <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-    <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-    <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" />
-    <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-    <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-    <br/>
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-    <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
-    <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-    <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
-    <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🗣️ Lingua – KI-Sprachtutor</h3>
+      <p>Sprachen lernen im Gespräch: Der Tutor passt sich dem Niveau von A1 bis C2 an und korrigiert Fehler direkt im Dialog.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Groq API</code></p>
+      <p><a href="https://lingua-ai-lern.netlify.app/"><b>Live-Demo</b></a> · <a href="https://github.com/MoHadi101/ai-language-tutor">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📱 QR Master</h3>
+      <p>Android-App zum Scannen, Erstellen und Teilen von QR-Codes, mit lokalem Verlauf und passenden Aktionen für Links und Telefonnummern.</p>
+      <p><code>Flutter</code> <code>Dart</code></p>
+      <p><a href="https://github.com/MoHadi101/QR_Code_Master/releases/download/v1.0.0/app-release.apk"><b>APK herunterladen</b></a> · <a href="https://github.com/MoHadi101/QR_Code_Master">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📻 Radio-Streaming-Portal</h3>
+      <p>Plattform zum Verwalten und Einbetten von Radiostreams, mit Login, Adminbereich, JSON-API und Embed-Player.</p>
+      <p><code>PHP</code> <code>MySQL</code> <code>Bootstrap</code> <code>JavaScript</code></p>
+      <p><a href="http://mohamadalhade.bplaced.net/htdocs/24_final/"><b>Live-Demo</b></a> · <a href="https://github.com/MoHadi101/Radio-Streaming-Portal">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📇 Kontaktverwaltung</h3>
+      <p>Full-Stack-Anwendung zum Anlegen, Bearbeiten und Löschen von Kontakten, mit REST-API und React-Oberfläche.</p>
+      <p><code>Java</code> <code>Maven</code> <code>React</code> <code>Vite</code></p>
+      <p><a href="https://github.com/MoHadi101/Contact-List-with-Java-and-React-Vite">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔴 Pokédex</h3>
+      <p>Web-App mit bis zu 1025 Pokémon, Live-Suche, Detailansicht und animierten Basiswerten, ganz ohne Framework.</p>
+      <p><code>JavaScript</code> <code>CSS</code> <code>PokéAPI</code></p>
+      <p><a href="https://pokedex-program.netlify.app"><b>Live-Demo</b></a> · <a href="https://github.com/MoHadi101/Pokemon_App">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧾 Invoice Generator</h3>
+      <p>Windows-Anwendung zum schnellen Erstellen und Verwalten von Rechnungen, mit fertigem Installer.</p>
+      <p><code>Python</code></p>
+      <p><a href="https://github.com/MoHadi101/Invoice-Generator/releases/download/v1.0.0/InvoiceGenerator-1.0-win64.msi"><b>MSI herunterladen</b></a> · <a href="https://github.com/MoHadi101/Invoice-Generator">Code</a></p>
+    </td>
+  </tr>
+</table>
 
----
+## 🛠️ Tech-Stack
 
-## 📂 Meine Projekte im Überblick
+| Bereich | Technologien |
+| :--- | :--- |
+| **Sprachen** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) |
+| **Web & Mobile** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square) ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white) |
+| **Datenbanken** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white) |
+| **Tools & Cloud** | ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) |
 
-| Projekt | Beschreibung | Hauptsprache | Live-Demo |
+## 📂 Weitere Projekte
+
+<details>
+<summary><b>Apps & Full Stack</b></summary>
+
+| Projekt | Beschreibung | Technik | Ansehen |
 | :--- | :--- | :--- | :--- |
-| **[📱 QR Master](https://github.com/MoHadi101/QR_Code_Master)** | 📱 QR Master – Eine moderne App zum Scannen, Erstellen und Verwalten von QR-Codes auf Android. | Flutter | [⬇️ Download für Android.apk-Datei](https://github.com/MoHadi101/QR_Code_Master/releases/download/v1.0.0/app-release.apk) |
-| **[🧾 Invoice-Generator](https://github.com/MoHadi101/Invoice-Generator)** | 🧾 Invoice Generator – Eine einfache und moderne Anwendung zum schnellen Erstellen und Verwalten von Rechnungen.| Python | [⬇️ Download für Windows.msi-Datei](https://github.com/MoHadi101/Invoice-Generator/releases/download/v1.0.0/InvoiceGenerator-1.0-win64.msi) |
-| **[🛒 OnlineRetailBillingSystem](https://github.com/MoHadi101/Billing-Project)** |🛒 OnlineRetailBillingSystem – Eine Windows-Anwendung zur einfachen und effizienten Erstellung und Verwaltung von Rechnungen.| Python | [⬇️ Download für Windows.msi-Datei](https://github.com/MoHadi101/Billing-Project/releases/download/v1.0.0/OnlineRetailBillingSystem-1.0-win64.msi) |
-| **[Sprachtutor_Dialogpartner](https://github.com/MoHadi101/ai-language-tutor)** | ein KI-gestützter Sprachtutor, der durch natürliche Konversation das Sprachenlernen demokratisiert. | TypeScript, Next.js , Groq API| [Zur Demo](https://lingua-ai-lern.netlify.app/) |
-| **[ToDo_List_App_LocalDataBase](https://github.com/MoHadi101/ToDo_List_App_LocalDataBase)** | Eine ToDo-List-App mit lokaler Datenbank (localStorage). | JavaScript | [Zur Demo](https://todo-list-app-demo.netlify.app/) |
-| **[📱ToDo_List_App](https://github.com/MoHadi101/ToDoListApp-For-Android)** | Eine einfache und übersichtliche Android-App zur Verwaltung deiner täglichen Aufgaben. | Kotlin, Room_Database | [⬇️ Download für Android · APK](https://github.com/MoHadi101/ToDoListApp-For-Android/releases/download/v1.0.0/ToDoListe.apk) |
-| **[Radio-Streaming-Portal](https://github.com/MoHadi101/Radio-Streaming-Portal)** | Eine moderne Webplattform zur Verwaltung und Einbettung von Radiostreams. | PHP, MySQL, HTML, CSS, JS, Bootstrap, FileZilla | [Zur Demo](http://mohamadalhade.bplaced.net/htdocs/24_final/) |
-| **[🔴 Pokédex](https://github.com/MoHadi101/Pokemon_App)** | Ein moderner Pokédex als Web-App. | JavaScript | [Live-Demo](https://pokedex-program.netlify.app) |
-| **[🎴 Memory Match](https://github.com/MoHadi101/Match_Cards)** | Ein modernes Memory-Spiel im Browser, 3D-Flip-Animationen, Timer, Fehlerzähler und Konfetti beim Gewinnen. | JavaScript | [Live-Demo](https://memory-match-cards.netlify.app) |
-| **[Corporate-Demo-Website](https://github.com/MoHadi101/Corporate-Demo-Website)** | Ein modernes Webdesign-Template für Unternehmen. | JavaScript | [Zur Demo](https://corporate-demo-website.netlify.app/) |
-| **[Currency_Converter](https://github.com/MoHadi101/Currency_Converter)** | Ein einfacher Währungsumrechner. | JavaScript | [Zur Demo](https://waehrungsumrechner-app.netlify.app/) |
-| **[Dark-Mode-Toggle](https://github.com/MoHadi101/Dark-Mode-Toggle)** | Umschalten zwischen Hell- und Dunkelmodus. | JavaScript | [Zur Demo](https://dark-modetoggle.netlify.app/) |
-| **[Digital_Clock](https://github.com/MoHadi101/Digital_Clock)** | Eine digitale Uhr mit Echtzeitanzeige. | JavaScript | [Zur Demo](https://digital-clock-image.netlify.app/) |
-| **[Encrypting](https://github.com/MoHadi101/Encrypting)** | Grundlegende Verschlüsselungstechniken. | Python | - |
-| **[Quiz-spiel](https://github.com/MoHadi101/Quiz-spiel)** | Ein interaktives Quiz-Spiel. | HTML | [Zur Demo](https://mohadi101.github.io/Quiz-spiel/) |
-| **[SQL-My-SQL](https://github.com/MoHadi101/SQL-My-SQL)** | Grundlagen der Webentwicklung mit MySQL. | PLpgSQL | - |
-| **[Rock_Paper_Scissors_Demo](https://github.com/MoHadi101/Rock_Paper_Scissors_Demo_using_html_Js)** | Klassisches "Schere, Stein, Papier". | JavaScript | [Zur Demo](https://rock-paper-scissors-demo-html-js.netlify.app/) |
-| **[Heart-trail-animation](https://github.com/MoHadi101/Heart-trail-animation)** | Animation mit einer Spur von Herzen. | JavaScript | [Zur Demo](https://heart-trail-animation-demo.netlify.app/) |
-| **[Rotating_image_gallery](https://github.com/MoHadi101/Rotating_image_gallery)** | Bildergalerie mit rotierenden Bildern. | JavaScript | [Zur Demo](https://rotating-image-gallery-demo.netlify.app/) |
-| **[Calculator with Js](https://github.com/MoHadi101/Tachenrechner_html_css_js)** | Ein Taschenrechner erstellt mit JavaScript. | JavaScript | [Zur Demo](https://calculator-using-js-demo.netlify.app/) |
-| **[MovieSearchPage / MovieYard](https://github.com/MoHadi101/MovieSearchPage)** | Suche nach Filminformationen. | JavaScript | [Zur Demo](https://movieyard-demo.netlify.app) |
-| **[the weather app is now online](https://github.com/MoHadi101/Weather_App)** | Web-App für aktuelle Wetterdaten. | JavaScript | [Zur Demo](https://das-wetter-app.netlify.app/) |
-| **[Kreditrechner & Zinsen](https://github.com/MoHadi101/Kreditrechner_using_PHP)** | Web-Site für Kredit und Zinsen rechnen. | PHP | [Zur Demo](http://mohamadalhade.bplaced.net/htdocs/rechenaufgabe.php?kredit=5000&zinssatz=4&laufzeit=5) |
-| **[Datenverwaltung mit Serialisierung](https://github.com/MoHadi101/Daten-Verwaltung-mit-PHP-Tabellen-Serialisierung/tree/main)** | Eine einfache CRUD-Anwendung. | PHP | [Zur Demo](http://mohamadalhade.bplaced.net/htdocs/18_serialize/serialize1.php) |
-| **[Full Stack PERN-Stack-Gemini-API-SaaS-Project](https://github.com/MoHadi101/PERN-Stack-Gemini-API-SaaS-Project)**| PERN Stack (React, Node.js, PostgreSQL, Gemini API, Clerk, Sentry) | PERN Stack | [Zur Demo](https://ugc-ai.netlify.app/) |
+| [To-do-App für Android](https://github.com/MoHadi101/ToDoListApp-For-Android) | Tägliche Aufgaben übersichtlich verwalten | Kotlin, Room | [APK](https://github.com/MoHadi101/ToDoListApp-For-Android/releases/download/v1.0.0/ToDoListe.apk) |
+| [Online Retail Billing System](https://github.com/MoHadi101/Billing-Project) | Rechnungen für den Einzelhandel unter Windows | Python | [MSI](https://github.com/MoHadi101/Billing-Project/releases/download/v1.0.0/OnlineRetailBillingSystem-1.0-win64.msi) |
+| [AI UGC Ads Generator](https://github.com/MoHadi101/PERN-Stack-Gemini-API-SaaS-Project) | KI-generierte Werbevideos und -bilder (Frontend noch unvollständig) | PERN-Stack, Gemini API | [Demo](https://ugc-ai.netlify.app/) |
+| [n8n AI Agent](https://github.com/MoHadi101/n8n-AI-Agent) | Workflow für einen Chat mit lokaler KI | n8n, Ollama | – |
 
+</details>
 
+<details>
+<summary><b>Web-Apps & Spiele</b></summary>
 
----
+| Projekt | Beschreibung | Technik | Ansehen |
+| :--- | :--- | :--- | :--- |
+| [Memory Match](https://github.com/MoHadi101/Match_Cards) | Memory mit 3D-Flip, Timer und Konfetti | JavaScript | [Demo](https://memory-match-cards.netlify.app) |
+| [Wetter-App](https://github.com/MoHadi101/Weather_App) | Aktuelle Wetterdaten | JavaScript | [Demo](https://das-wetter-app.netlify.app/) |
+| [MovieYard](https://github.com/MoHadi101/MovieSearchPage) | Suche nach Filminformationen | JavaScript | [Demo](https://movieyard-demo.netlify.app) |
+| [Währungsumrechner](https://github.com/MoHadi101/Currency_Converter) | Beträge zwischen Währungen umrechnen | JavaScript | [Demo](https://waehrungsumrechner-app.netlify.app/) |
+| [To-do-Liste](https://github.com/MoHadi101/ToDo_List_App_LocalDataBase) | Aufgabenliste mit Speicherung im Browser | JavaScript | [Demo](https://todo-list-app-demo.netlify.app/) |
+| [Taschenrechner](https://github.com/MoHadi101/Tachenrechner_html_css_js) | Taschenrechner im Browser | JavaScript | [Demo](https://calculator-using-js-demo.netlify.app/) |
+| [Quiz-Spiel](https://github.com/MoHadi101/Quiz-spiel) | Interaktives Quiz | HTML | [Demo](https://mohadi101.github.io/Quiz-spiel/) |
+| [Schere, Stein, Papier](https://github.com/MoHadi101/Rock_Paper_Scissors_Demo_using_html_Js) | Der Klassiker im Browser | JavaScript | [Demo](https://rock-paper-scissors-demo-html-js.netlify.app/) |
 
- <!--## 📊 GitHub-Statistiken (live)-->
+</details>
 
- <!-- <div align="center">-->
-  <!-- 1. Normale Stats (Alternative 1) -->
- <!--  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=MoHadi101&show_icons=true&theme=radical&hide_border=true" /> -->
-  
-  <!-- 2. Top-Sprachen (Alternative 1) -->
- <!--  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoHadi101&layout=compact&theme=radical&hide_border=true" /> -->
+<details>
+<summary><b>UI & Webdesign</b></summary>
 
-  <!-- 3. Streak Stats (anderer, sehr stabiler Dienst) -->
- <!--<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=MoHadi101&theme=radical&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
-</p>
-</div>-->
+| Projekt | Beschreibung | Technik | Ansehen |
+| :--- | :--- | :--- | :--- |
+| [Corporate-Website](https://github.com/MoHadi101/Corporate-Demo-Website) | Webdesign-Template für Unternehmen | JavaScript | [Demo](https://corporate-demo-website.netlify.app/) |
+| [Rotierende Bildergalerie](https://github.com/MoHadi101/rotating_image_gallery) | Galerie mit rotierenden Bildern | JavaScript | [Demo](https://rotating-image-gallery-demo.netlify.app/) |
+| [Digitaluhr](https://github.com/MoHadi101/Digital_Clock) | Uhr mit Echtzeitanzeige | JavaScript | [Demo](https://digital-clock-image.netlify.app/) |
+| [Dark-Mode-Toggle](https://github.com/MoHadi101/Dark-Mode-Toggle) | Wechsel zwischen Hell- und Dunkelmodus | JavaScript | [Demo](https://dark-modetoggle.netlify.app/) |
+| [Herz-Animation](https://github.com/MoHadi101/Heart-trail-animation) | Animierte Spur aus Herzen | JavaScript | [Demo](https://heart-trail-animation-demo.netlify.app/) |
 
----
+</details>
 
-## 🌐 Meine digitale Heimat
+<details>
+<summary><b>PHP, Datenbanken & Grundlagen</b></summary>
 
-<p align="center">
-  <a href="https://www.xing.com/profile/Mohamad_AlHade035323" target="_blank">
-    <img src="https://img.shields.io/badge/Xing-006567?style=for-the-badge&logo=xing&logoColor=white" alt="Xing"/>
-  </a>
-  <a href="https://mohamadalhadeportfolio.netlify.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="https://www.linkedin.com/in/mohamad-al-hade-9b3790292/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</p>
+| Projekt | Beschreibung | Technik | Ansehen |
+| :--- | :--- | :--- | :--- |
+| [Kreditrechner](https://github.com/MoHadi101/Kreditrechner_using_PHP) | Kredite und Zinsen berechnen | PHP | [Demo](http://mohamadalhade.bplaced.net/htdocs/rechenaufgabe.php?kredit=5000&zinssatz=4&laufzeit=5) |
+| [Datenverwaltung](https://github.com/MoHadi101/Daten-Verwaltung-mit-PHP-Tabellen-Serialisierung) | CRUD-Anwendung mit Serialisierung | PHP | [Demo](http://mohamadalhade.bplaced.net/htdocs/18_serialize/serialize1.php) |
+| [SQL-Grundlagen](https://github.com/MoHadi101/SQL-My-SQL) | Grundlagen der Webentwicklung mit MySQL | SQL | – |
+| [Encrypting](https://github.com/MoHadi101/Encrypting) | Grundlegende Verschlüsselungstechniken | Python | – |
 
----
+</details>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=300&color=2ECC71&center=true&vCenter=true&width=800&lines=Offen+für+spannende+Projekte;Let's+code+something+awesome!;Kontaktiere+mich+einfach" alt="Footer Typing">
-</p>
+➡️ [Alle Repositories ansehen](https://github.com/MoHadi101?tab=repositories)
+
+## 📫 Kontakt
+
+Du hast ein spannendes Projekt oder suchst Unterstützung bei einem Open-Source-Vorhaben? Schreib mir gern über [LinkedIn](https://www.linkedin.com/in/mohamad-al-hade-9b3790292/) oder [Xing](https://www.xing.com/profile/Mohamad_AlHade035323).
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=MoHadi101&label=Profilaufrufe&color=0A84FF&style=flat-square" alt="Profilaufrufe" />
+</div>
