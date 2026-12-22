@@ -22,8 +22,8 @@ Ich bin **Mohamad Al Hade** und baue gern moderne Anwendungen, vom Browser-Spiel
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>✉️ Einmalpost</h3>
-      <p>Passwörter über einen Link teilen, der genau einmal funktioniert. Verschlüsselt im Browser und direkt von Gerät zu Gerät übertragen.</p>
+      <h3>🔥 Einmalpost</h3>
+      <p>Nachrichten, lange Texte und Passwörter über einen Link teilen, der genau einmal funktioniert. Verschlüsselt im Browser und direkt von Gerät zu Gerät übertragen.</p>
       <p><code>JavaScript</code> <code>Web Crypto</code> <code>WebRTC</code></p>
       <p><a href="https://mohamadalhadeportfolio.netlify.app/einmalpost/"><b>Live-Demo</b></a> · <a href="https://github.com/MoHadi101/einmalpost">Code</a></p>
     </td>
