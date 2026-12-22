@@ -39,7 +39,7 @@ Ich bin **Mohamad Al Hade** und baue gern moderne Anwendungen, vom Browser-Spiel
       <h3>📻 Radio-Streaming-Portal</h3>
       <p>Plattform zum Verwalten und Einbetten von Radiostreams, mit Login, Adminbereich, JSON-API und Embed-Player.</p>
       <p><code>PHP</code> <code>MySQL</code> <code>Bootstrap</code> <code>JavaScript</code></p>
-      <p><a href="http://mohamadalhade.bplaced.net/htdocs/24_final/"><b>Live-Demo</b></a> · <a href="https://github.com/MoHadi101/Radio-Streaming-Portal">Code</a></p>
+      <p><a href="https://github.com/MoHadi101/Radio-Streaming-Portal">Code</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>📇 Kontaktverwaltung</h3>
@@ -82,7 +82,7 @@ Ich bin **Mohamad Al Hade** und baue gern moderne Anwendungen, vom Browser-Spiel
 | :--- | :--- | :--- | :--- |
 | [To-do-App für Android](https://github.com/MoHadi101/ToDoListApp-For-Android) | Tägliche Aufgaben übersichtlich verwalten | Kotlin, Room | [APK](https://github.com/MoHadi101/ToDoListApp-For-Android/releases/download/v1.0.0/ToDoListe.apk) |
 | [Online Retail Billing System](https://github.com/MoHadi101/Billing-Project) | Rechnungen für den Einzelhandel unter Windows | Python | [MSI](https://github.com/MoHadi101/Billing-Project/releases/download/v1.0.0/OnlineRetailBillingSystem-1.0-win64.msi) |
-| [AI UGC Ads Generator](https://github.com/MoHadi101/PERN-Stack-Gemini-API-SaaS-Project) | KI-generierte Werbevideos und -bilder (Frontend noch unvollständig) | PERN-Stack, Gemini API | [Demo](https://ugc-ai.netlify.app/) |
+| [AI UGC Ads Generator](https://github.com/MoHadi101/PERN-Stack-Gemini-API-SaaS-Project) | Konzept für eine SaaS-Plattform, die Werbevideos und -bilder mit KI erstellt. Die Weiterentwicklung ist geplant. | PERN-Stack, Gemini API | [Demo](https://ugc-ai.netlify.app/) |
 | [n8n AI Agent](https://github.com/MoHadi101/n8n-AI-Agent) | Workflow für einen Chat mit lokaler KI | n8n, Ollama | – |
 
 </details>
@@ -121,8 +121,8 @@ Ich bin **Mohamad Al Hade** und baue gern moderne Anwendungen, vom Browser-Spiel
 
 | Projekt | Beschreibung | Technik | Ansehen |
 | :--- | :--- | :--- | :--- |
-| [Kreditrechner](https://github.com/MoHadi101/Kreditrechner_using_PHP) | Kredite und Zinsen berechnen | PHP | [Demo](http://mohamadalhade.bplaced.net/htdocs/rechenaufgabe.php?kredit=5000&zinssatz=4&laufzeit=5) |
-| [Datenverwaltung](https://github.com/MoHadi101/Daten-Verwaltung-mit-PHP-Tabellen-Serialisierung) | CRUD-Anwendung mit Serialisierung | PHP | [Demo](http://mohamadalhade.bplaced.net/htdocs/18_serialize/serialize1.php) |
+| [Kreditrechner](https://github.com/MoHadi101/Kreditrechner_using_PHP) | Kredite und Zinsen berechnen | PHP | – |
+| [Datenverwaltung](https://github.com/MoHadi101/Daten-Verwaltung-mit-PHP-Tabellen-Serialisierung) | CRUD-Anwendung mit Serialisierung | PHP | – |
 | [SQL-Grundlagen](https://github.com/MoHadi101/SQL-My-SQL) | Grundlagen der Webentwicklung mit MySQL | SQL | – |
 | [Encrypting](https://github.com/MoHadi101/Encrypting) | Grundlegende Verschlüsselungstechniken | Python | – |
 
