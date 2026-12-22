@@ -22,38 +22,38 @@ Ich bin **Mohamad Al Hade** und baue gern moderne Anwendungen, vom Browser-Spiel
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3>✉️ Einmalpost</h3>
+      <p>Passwörter über einen Link teilen, der genau einmal funktioniert. Verschlüsselt im Browser und direkt von Gerät zu Gerät übertragen.</p>
+      <p><code>JavaScript</code> <code>Web Crypto</code> <code>WebRTC</code></p>
+      <p><a href="https://mohamadalhadeportfolio.netlify.app/einmalpost/"><b>Live-Demo</b></a> · <a href="https://github.com/MoHadi101/einmalpost">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
       <h3>🗣️ Lingua – KI-Sprachtutor</h3>
       <p>Sprachen lernen im Gespräch: Der Tutor passt sich dem Niveau von A1 bis C2 an und korrigiert Fehler direkt im Dialog.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Groq API</code></p>
       <p><a href="https://lingua-ai-lern.netlify.app/"><b>Live-Demo</b></a> · <a href="https://github.com/MoHadi101/ai-language-tutor">Code</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>📱 QR Master</h3>
       <p>Android-App zum Scannen, Erstellen und Teilen von QR-Codes, mit lokalem Verlauf und passenden Aktionen für Links und Telefonnummern.</p>
       <p><code>Flutter</code> <code>Dart</code></p>
       <p><a href="https://github.com/MoHadi101/QR_Code_Master/releases/download/v1.0.0/app-release.apk"><b>APK herunterladen</b></a> · <a href="https://github.com/MoHadi101/QR_Code_Master">Code</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>📻 Radio-Streaming-Portal</h3>
       <p>Plattform zum Verwalten und Einbetten von Radiostreams, mit Login, Adminbereich, JSON-API und Embed-Player.</p>
       <p><code>PHP</code> <code>MySQL</code> <code>Bootstrap</code> <code>JavaScript</code></p>
       <p><a href="https://github.com/MoHadi101/Radio-Streaming-Portal">Code</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>📇 Kontaktverwaltung</h3>
       <p>Full-Stack-Anwendung zum Anlegen, Bearbeiten und Löschen von Kontakten, mit REST-API und React-Oberfläche.</p>
       <p><code>Java</code> <code>Maven</code> <code>React</code> <code>Vite</code></p>
       <p><a href="https://github.com/MoHadi101/Contact-List-with-Java-and-React-Vite">Code</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔴 Pokédex</h3>
-      <p>Web-App mit bis zu 1025 Pokémon, Live-Suche, Detailansicht und animierten Basiswerten, ganz ohne Framework.</p>
-      <p><code>JavaScript</code> <code>CSS</code> <code>PokéAPI</code></p>
-      <p><a href="https://pokedex-program.netlify.app"><b>Live-Demo</b></a> · <a href="https://github.com/MoHadi101/Pokemon_App">Code</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🧾 Invoice Generator</h3>
@@ -92,6 +92,7 @@ Ich bin **Mohamad Al Hade** und baue gern moderne Anwendungen, vom Browser-Spiel
 
 | Projekt | Beschreibung | Technik | Ansehen |
 | :--- | :--- | :--- | :--- |
+| [Pokédex](https://github.com/MoHadi101/Pokemon_App) | Bis zu 1025 Pokémon mit Live-Suche und Detailansicht | JavaScript, PokéAPI | [Demo](https://pokedex-program.netlify.app) |
 | [Memory Match](https://github.com/MoHadi101/Match_Cards) | Memory mit 3D-Flip, Timer und Konfetti | JavaScript | [Demo](https://memory-match-cards.netlify.app) |
 | [Wetter-App](https://github.com/MoHadi101/Weather_App) | Aktuelle Wetterdaten | JavaScript | [Demo](https://das-wetter-app.netlify.app/) |
 | [MovieYard](https://github.com/MoHadi101/MovieSearchPage) | Suche nach Filminformationen | JavaScript | [Demo](https://movieyard-demo.netlify.app) |
